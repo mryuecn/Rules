@@ -20,5 +20,4 @@ DOMAIN-SUFFIX,macwk.com
 DOMAIN-SUFFIX,macbl.com
 
 # 云鲸扫地机器人
-DOMAIN-SUFFIX,narwal.com
-DOMAIN-SUFFIX,narwaltech.com
+DOMAIN,cn-sweeper.narwaltech.com
