@@ -19,5 +19,7 @@ DOMAIN-SUFFIX,mryuecn.cc.cd
 DOMAIN-SUFFIX,macwk.com
 DOMAIN-SUFFIX,macbl.com
 
+DOMAIN,testingcf.jsdelivr.net
+
 # 云鲸扫地机器人
 DOMAIN,cn-sweeper.narwaltech.com
